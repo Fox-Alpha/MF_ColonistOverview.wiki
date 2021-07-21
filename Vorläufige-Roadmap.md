@@ -1,5 +1,8 @@
 > Eine vorläufige und grobe Roadmap für die Entwicklung
 
+- Funktionen die in der ersten Version vorhanden sind können unter [Roadmap des Projektes](https://github.com/Fox-Alpha/MF_ColonistOverview/milestones) eingesehen werden.
+- Unter [Projekte](https://github.com/Fox-Alpha/MF_ColonistOverview/projects/1) kann meine Planung und der Fortschritt begutachtet werden
+
 ## Reihenfolge noch offen !
 
 * Überwachen des Savegame Ordner (\Eigene Dateien\Mercury Fallen\Saves)
